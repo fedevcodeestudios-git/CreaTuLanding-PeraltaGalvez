@@ -1,0 +1,16 @@
+.cart-container {
+    background-color: #fef2dc;
+}
+
+.cart {
+    cursor: pointer;
+    background-color: #fef2dc;
+    transition: all .2s ease-in-out;
+    padding: 8px;
+    border-radius: 16px;
+}
+
+.cart:hover {
+    transition: all .2s ease-in-out;
+    background-color: #ffe7bb;
+}
